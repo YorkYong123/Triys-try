@@ -1,0 +1,547 @@
+/* lg */
+
+@media (min-width: 1400px) {}
+
+/* md */
+
+@media (min-width: 992px) and (max-width: 1199px) {
+    .brand-content {
+        padding: 25px 20px;
+    }
+    
+    /*Welcome Section / About Us - Medium Devices*/
+    #welcome-section h2 {
+        font-size: 3em !important;
+    }
+    
+    #welcome-section p,
+    .scroll-reveal-text {
+        font-size: 1.5em !important;
+        line-height: 1.65;
+    }
+    
+    .scroll-reveal-text .text-line {
+        margin-bottom: 0.35em;
+    }
+    .overlay a.folio-detail {
+        font-size: 35px;
+        top: 25px;
+    }
+    .overlay a.folio-detail,
+    .overlay a.folio-link {
+        left: 30px;
+    }
+    .overlay h2 {
+        top: 15%;
+        font-size: 20px;
+    }
+    .overlay p {
+        top: 15%;
+        font-size: 14px;
+    }
+    .overlay a.folio-link {
+        bottom: 12px;
+    }
+    .social-icons {
+        bottom: 25px;
+    }
+}
+
+/* sm */
+
+@media (min-width: 768px) and (max-width: 991px) {
+    #navigation .navbar-right {
+        margin-right: 13px;
+    }
+    #navigation .navbar-right li a {
+        padding: 10px 8px;
+    }
+    #navigation .navbar-fixed-top .navbar-right li a {
+        padding: 15px 10px;
+    }
+    .container>.carousel-arrows {
+        left: 15px;
+    }
+    .brand-content {
+        padding: 15px;
+    }
+    
+    /*Welcome Section / About Us*/
+    #welcome-section h2 {
+        font-size: 2.5em !important;
+    }
+    
+    #welcome-section p,
+    .scroll-reveal-text {
+        font-size: 1.3em !important;
+        line-height: 1.7;
+    }
+    
+    .scroll-reveal-text .text-line {
+        margin-bottom: 0.4em;
+    }
+    #service .col-md-3 {
+        margin-bottom: 45px;
+    }
+    .portfolio-items li {
+        width: 33.33%;
+    }
+    .portfolio-content .overlay {
+        padding: 40px;
+    }
+    .overlay a.folio-detail {
+        top: 50px;
+        font-size: 45px;
+    }
+    .overlay a.folio-detail,
+    .overlay a.folio-link {
+        left: 40px;
+    }
+    .overlay h2 {
+        top: 20%;
+    }
+    .overlay p {
+        top: 22%;
+        font-size: 14px;
+    }
+    .about-content {
+        text-align: justify;
+    }
+    .skills-section {
+        margin-left: -15px;
+    }
+    .skill-data {
+        margin-left: -22px;
+        line-height: 160px;
+    }
+    .skill-circle canvas {
+        width: 100% !important;
+    }
+    .team-member .overlay h4 {
+        top: 0;
+    }
+    .team-member .overlay p {
+        top: -3%;
+        line-height: 20px;
+    }
+    .social-icons {
+        bottom: 7px;
+    }
+    .social-icons li {
+        margin-right: 17px;
+    }
+    .blog-image img {
+        width: 100%;
+    }
+    h3.timer {
+        font-size: 80px;
+    }
+    .client-left,
+    .client-right {
+        bottom: -10px;
+        font-size: 48px;
+    }
+}
+
+/* xs */
+
+@media (max-width: 767px) {
+    body {
+        font-size: 14px;
+    }
+    h1 {
+        font-size: 20px;
+    }
+    h2 {
+        font-size: 18px;
+    }
+    h3 {
+        font-size: 17px;
+    }
+    /*Navigation*/
+    .top-bar {
+        display: none;
+    }
+    .search {
+        display: none;
+    }
+    .main-nav {
+        background-color: #fff;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+    }
+    a.navbar-brand {
+        background-color: #fff;
+        height: 65px;
+        padding: 15px;
+        color: #000;
+    }
+    a.navbar-brand img {
+        width: 50%;
+        margin: 0 auto;
+        display: block;
+    }
+    .navbar-brand h1 {
+        margin-left: 7px;
+    }
+    .navbar-brand h2 {
+        font-size: 10px;
+        margin-top: 5px;
+    }
+    #navigation .navbar-right {
+        margin-right: 0;
+        margin-top: 0;
+    }
+    #navigation .navbar-right li a {
+        padding: 6px 17px;
+        font-size: 12px;
+        color: #000;
+    }
+    #navigation .navbar-right li a.active,
+    #navigation .navbar-right li a:hover,
+    #navigation .navbar-right li a:focus,
+    #navigation .navbar-right li.active a {
+        background-color: #f5f5f5;
+        color: #000;
+    }
+    
+    /*Welcome Section / About Us*/
+    #welcome-section {
+        min-height: auto;
+        padding: 60px 0;
+    }
+    
+    #welcome-section h2 {
+        font-size: 2em !important;
+        margin-bottom: 25px;
+    }
+    
+    #welcome-section p,
+    .scroll-reveal-text {
+        font-size: 1.1em !important;
+        line-height: 1.8;
+        padding: 0 10px;
+    }
+    
+    .scroll-reveal-text .text-line {
+        margin-bottom: 0.5em;
+        font-size: 1em;
+    }
+    
+    .welcome-content {
+        max-width: 100%;
+        padding: 0 15px;
+    }
+    /*Home Carousel*/
+    #home-carousel .item {
+        height: 650px;
+    }
+    .carousel-caption {
+        top: 75px;
+    }
+    .carousel-caption h1,
+    .brand-content h2 {
+        font-size: 20px;
+    }
+    .carousel-caption h2 {
+        font-size: 36px;
+    }
+    .container>.carousel-arrows {
+        top: 260px;
+        left: 15px;
+    }
+    .home-carousel-left,
+    .home-carousel-right {
+        font-size: 24px;
+    }
+    .home-carousel-right {
+        left: 18px;
+    }
+    .brand-promotion {
+        bottom: 25px;
+        left: 10px;
+        right: 25px;
+    }
+    .brand-content {
+        margin-bottom: 5px;
+        margin-right: -25px;
+        padding: 3px 15px 20px;
+    }
+    .brand-content p {
+        display: none;
+    }
+    /*Service*/
+    .padding-top {
+        padding-top: 45px
+    }
+    .padding-bottom,
+    .section-title {
+        padding-bottom: 45px;
+    }
+    #service .col-md-3 {
+        float: left;
+        margin-bottom: 45px;
+        width: 50%;
+    }
+    .skill {
+        margin-bottom: 30px;
+    }
+    .skill-circle canvas {
+        width: 100% !important;
+    }
+    .skill-data {
+        font-size: 20px;
+        line-height: 195px;
+        margin-left: -18px;
+    }
+    .service-text h4 {
+        margin-bottom: 15px;
+    }
+    #team-carousel .carousel-inner .col-sm-3 {
+        width: 50%;
+        float: left;
+    }
+    .team-carousel-left,
+    .team-carousel-right {
+        bottom: -65px;
+        font-size: 18px;
+        height: 40px;
+        line-height: 45px;
+        width: 40px;
+    }
+    .team-carousel-left {
+        margin-left: -50px;
+    }
+    .team-carousel-right {
+        margin-right: -50px;
+    }
+    /*Parallax*/
+    .parallax-content h1 {
+        line-height: 30px;
+    }
+    /*Works*/
+    .portfolio-items li {
+        width: 49.97%;
+    }
+    .filter li a {
+        font-size: 16px;
+        padding: 2px 10px;
+    }
+    .portfolio-content .overlay {
+        padding: 20px;
+    }
+    .overlay a.folio-detail {
+        font-size: 35px;
+        top: 25px;
+    }
+    .overlay a.folio-detail,
+    .overlay a.folio-link {
+        left: 25px;
+    }
+    .overlay h2 {
+        top: 20%;
+    }
+    .overlay p {
+        top: 22%;
+        font-size: 12px;
+    }
+    /*Blog*/
+    .entry-content {
+        padding: 10px 30px 30px;
+    }
+    .entry-content a h2 {
+        line-height: 24px;
+        margin-bottom: 10px;
+    }
+    .entry-meta span a {
+        font-size: 14;
+    }
+    .post-date {
+        font-size: 30px;
+        line-height: 24px;
+        padding: 10px 20px 0;
+    }
+    .post-date span {
+        font-size: 15px;
+    }
+    /*fun fact*/
+    #fun-fact .funs i {
+        font-size: 35px;
+        margin-bottom: 0;
+    }
+    h3.timer {
+        font-size: 45px;
+        margin-top: 10px;
+    }
+    .btn.btn-default {
+        padding: 10px 50px 8px;
+        font-size: 12px;
+    }
+    /*Charity*/
+    #charity {
+        overflow: hidden;
+    }
+    #charity-carousel .item ul li {
+        width: 50%;
+    }
+    /*Clients*/
+    #clients {
+        overflow: hidden;
+    }
+    #clients-carousel .item ul li {
+        width: 50%;
+    }
+    .client-left,
+    .client-right {
+        display: none;
+    }
+    /*Pricing Table*/
+    .pricing-table .col-sm-3 {
+        width: 50%;
+        float: left;
+    }
+    .single-table {
+        margin-bottom: 35px;
+    }
+    #twitter i {
+        font-size: 60px;
+        margin-bottom: 20px;
+    }
+    /*Contact*/
+    .contact-content .col-sm-4 {
+        margin-bottom: 35px;
+    }
+    #gmap {
+        height: 300px;
+    }
+    #footer {
+        padding-bottom: 7px;
+        padding-top: 18px;
+    }
+    #footer a.to-top {
+        top: -12px;
+    }
+}
+
+/* XS Portrait */
+
+@media (max-width: 479px) {
+    .container>.carousel-arrows {
+        top: 315px;
+    }
+    
+    /*Welcome Section / About Us - Extra Small Devices*/
+    #welcome-section {
+        padding: 40px 0;
+    }
+    
+    #welcome-section h2 {
+        font-size: 1.6em !important;
+        margin-bottom: 20px;
+    }
+    
+    #welcome-section p,
+    .scroll-reveal-text {
+        font-size: 0.95em !important;
+        line-height: 1.9;
+        padding: 0 5px;
+    }
+    
+    .scroll-reveal-text .text-line {
+        margin-bottom: 0.6em;
+        transform: translateY(5px);
+    }
+    #service .col-md-3 {
+        float: none;
+        margin-bottom: 45px;
+        width: 100%;
+    }
+    .portfolio-items li {
+        width: 100%;
+    }
+    .project-card {
+        margin-bottom: 30px;
+    }
+    .project-item img {
+        height: 220px;
+    }
+    .portfolio-content .overlay {
+        padding: 100px 30px 30px 30px;
+    }
+    .overlay a.folio-detail,
+    .overlay a.folio-link {
+        left: 33px;
+    }
+    .overlay h2 {
+        top: 0;
+    }
+    .overlay p {
+        top: 5px;
+    }
+    .overlay a.folio-detail {
+        top: 50px;
+    }
+    .skill-data {
+        line-height: 120px;
+    }
+    #team-carousel .carousel-inner .col-sm-3,
+    .pricing-table .col-sm-3 {
+        width: 100%;
+        float: none;
+    }
+    .single-blog {
+        height: auto;
+    }
+    .single-blog img {
+        width: 100%;
+    }
+    .blog-image,
+    .entry-content {
+        float: none;
+        width: 100%;
+    }
+    .funs .col-xs-4 {
+        width: 100%;
+        margin-bottom: 35px;
+    }
+}
+
+/* Mobile Landscape Optimization */
+@media (max-width: 767px) and (orientation: landscape) {
+    #welcome-section {
+        min-height: auto;
+        padding: 40px 0;
+    }
+    
+    #welcome-section h2 {
+        font-size: 1.8em !important;
+        margin-bottom: 20px;
+    }
+    
+    #welcome-section p,
+    .scroll-reveal-text {
+        font-size: 1em !important;
+        line-height: 1.6;
+    }
+    
+    .scroll-reveal-text .text-line {
+        margin-bottom: 0.3em;
+    }
+}
+
+/* Tablet Portrait Specific */
+@media (min-width: 768px) and (max-width: 991px) and (orientation: portrait) {
+    #welcome-section {
+        padding: 70px 0;
+    }
+    
+    #welcome-section h2 {
+        font-size: 2.8em !important;
+    }
+    
+    .scroll-reveal-text .text-line {
+        margin-bottom: 0.45em;
+    }
+}
